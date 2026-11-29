@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.upstackdata/upstack-data",
+  "description": "Ad tracking and attribution for online commerce.",
+  "title": "Upstack Data",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.upstackdata.com",
+  "icons": [
+    {
+      "src": "https://www.upstackdata.com/logos/upstack-data-square-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.upstackdata.com/auth/mcp"
+    }
+  ]
+}
