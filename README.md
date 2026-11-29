@@ -11,6 +11,10 @@
   <a href="https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522upstack-data%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fapi.upstackdata.com%252Fauth%252Fmcp%2522%257D"><img src="https://img.shields.io/badge/VS_Code-Install_server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code" height="32"></a>
 </p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/com.upstackdata/upstack-data"><img src="https://glama.ai/mcp/connectors/com.upstackdata/upstack-data/badges/score.svg" alt="Upstack Data MCP connector"></a>
+</p>
+
 This is the official MCP server for [Upstack Data](https://www.upstackdata.com). Upstack Data does server-side tracking, identity resolution and multi-touch attribution for Shopify and DTC brands, and forwards deduplicated conversions to Meta, Google, TikTok and Klaviyo.
 
 The server lets an AI app such as Claude, ChatGPT or Cursor read your store's Upstack data and work with your dashboards. Ask which channels and campaigns drove orders, how cohorts retain, where shoppers drop out of a funnel, or have it build a dashboard for you.
