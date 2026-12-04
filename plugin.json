@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "upstack-data",
+  "version": "1.0.0",
+  "description": "Ad tracking and attribution for online commerce.",
+  "author": {
+    "name": "Upstack Data OP, LLC",
+    "email": "success@upstackdata.com",
+    "url": "https://www.upstackdata.com"
+  },
+  "homepage": "https://www.upstackdata.com",
+  "repository": "https://github.com/upstack-data/upstack-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "attribution",
+    "shopify",
+    "ecommerce",
+    "marketing-analytics",
+    "server-side-tracking"
+  ]
+}
