@@ -1,0 +1,10 @@
+{
+  "name": "upstack-data",
+  "version": "1.0.0",
+  "description": "Ad tracking and attribution for online commerce.",
+  "mcpServers": {
+    "upstack-data": {
+      "httpUrl": "https://api.upstackdata.com/auth/mcp"
+    }
+  }
+}
