@@ -19,4 +19,6 @@ Call `list_measures` and `list_filters` when you need measure ids or filter fiel
 
 To create or change a dashboard, use `list_dashboard_views`, `get_dashboard_view`, `list_dashboard_widget_types`, `get_dashboard_defaults`, `build_dashboard_view`, `edit_dashboard_view`, `copy_dashboard_view`, `undo_dashboard_view_edit`, `delete_dashboard_view` or `set_default_dashboard_view` as appropriate. Write tools can overwrite or delete views; confirm before a destructive edit.
 
+To share a dashboard publicly, use `get_dashboard_view_share` and `share_dashboard_view`. They work only if the user allowed public share links when connecting. Ask before making a link anyone can open, and show the link exactly as returned: it isn't shown again.
+
 Do not invent metrics, certifications, customer counts or funding. If a tool returns an error, report it and, for product feedback, use `submit_feedback` only when the user asks.
