@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Public share links: `get_dashboard_view_share` and `share_dashboard_view` (28 tools), for connections where the user ticked the public share links option at sign-in.
+
 ## 1.0.0 (2026-11-29)
 
 - Hosted MCP server at `https://api.upstackdata.com/auth/mcp` (Streamable HTTP).

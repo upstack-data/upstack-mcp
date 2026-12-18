@@ -47,10 +47,10 @@ You don't need an API key. When you add the server:
 
 1. Your AI app opens an Upstack sign-in page in your browser.
 2. Sign in with your Upstack login.
-3. Pick the store or stores to connect (up to 10), then approve.
-4. Your browser returns to the AI app, and the Upstack tools are ready.
+3. Pick the store or stores to connect (up to 10). To let the AI app make public share links to your dashboards, tick that option. It's off unless you tick it.
+4. Approve. Your browser returns to the AI app, and the Upstack tools are ready.
 
-The connection can read your store's analytics, costs and dashboards, and can edit dashboards. To disconnect, remove the server in your AI app.
+The connection can read your store's analytics, costs and dashboards, and can edit dashboards. It can make public share links only if you ticked that option. To change it, connect again. To disconnect, remove the server in your AI app.
 
 ## How do I add it to Claude?
 
@@ -193,6 +193,8 @@ Dates are `YYYY-MM-DD`, both ends included, and read in UTC unless you pass `tim
 | `copy_dashboard_view` | Saves a copy of a view as a new view. | `dashboardViewId` | `name` | Write |
 | `delete_dashboard_view` | Deletes a view and all its widgets. This can't be undone. | `dashboardViewId` | | Write, can overwrite |
 | `set_default_dashboard_view` | Makes a view the one that opens first for its kind of board. | `dashboardViewId` | `type` | Write, can overwrite |
+| `get_dashboard_view_share` | Returns a view's public share link status, who made it and its settings. Never the link itself. Needs the public share links option. | `dashboardViewId` | | Read |
+| `share_dashboard_view` | Turns a view's public share link on or off, gives it a new link, or changes its expiry, what visitors can change and its locked filters. The link is shown once. Passwords are set in Upstack, not here. Needs the public share links option. | `dashboardViewId`, `action` | `settings` | Write, can overwrite |
 | `submit_feedback` | Sends a bug report, feature request or feedback to the Upstack team. A report you ask for is saved as a draft you review and send yourself. | `type`, `title`, `description`, `reportedBy` | `expected`, `actual`, `steps`, `toolName`, `errorMessage`, `storeId` | Write |
 
 "Read" tools carry `readOnlyHint: true`. "Write, can overwrite" tools carry `destructiveHint: true`.
