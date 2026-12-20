@@ -187,6 +187,9 @@ Dates are `YYYY-MM-DD`, both ends included, and read in UTC unless you pass `tim
 | `get_dashboard_view` | Returns one dashboard view with its widgets, measures and settings. | `dashboardViewId` | `storeId` | Read |
 | `list_dashboard_widget_types` | Lists every widget type with its inputs, styles, sizes and display options. | | | Read |
 | `get_dashboard_defaults` | Returns the view that opens first for each kind of board. | | | Read |
+| `list_column_presets` | Lists the store's saved column presets for the Attribution table, in menu order. | `table` | `storeId` | Read |
+| `save_column_preset` | Adds a column preset, or with `columnPresetId` renames it, replaces its columns or moves it. | | `columnPresetId`, `table`, `name`, `columns`, `order`, `storeId` | Write |
+| `delete_column_preset` | Deletes a column preset from everyone's columns menu. Can't be undone. | `columnPresetId` | `storeId` | Write, can overwrite |
 | `build_dashboard_view` | Creates a dashboard view and adds its sections and widgets in one call. With `type` `attribution_view` it saves an Attribution report view. | `name`, `edits` | `type`, `view` | Write |
 | `edit_dashboard_view` | Applies up to 50 edits to a view: add, move, resize or remove widgets and sections, and change board settings. All apply or none do. Attribution tables take a model, window, accounting, up to 2 comparisons and a product breakdown. On an Attribution report view, `set_view` also saves the report's level, value source, conversion event, drilldown and breakdown. | `dashboardViewId`, `edits` | | Write, can overwrite |
 | `undo_dashboard_view_edit` | Reverts the last agent change to a view, one step per call. | `dashboardViewId` | | Write, can overwrite |
