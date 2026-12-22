@@ -12,7 +12,7 @@ Use the query tools that match the question:
 - `query_metrics` for measures over time, split by dimensions, with an optional comparison period.
 - `query_attribution` for crediting orders or events to UTM sources, campaigns, ad sets or ads.
 - `query_cohorts` for customers grouped by first-order period, including revenue, retention, margin or lifetime value.
-- `query_funnel` for sessions or people reaching each step of a funnel.
+- `query_funnel` for events, sessions or people at each step of a funnel.
 - `query_channel_details` or `query_ads` for ad accounts, campaigns, ad sets or ads and their metrics.
 
 Call `list_measures` and `list_filters` when you need measure ids or filter fields. Dates are `YYYY-MM-DD`, both ends included, and read in UTC unless a `timezone` is passed.
