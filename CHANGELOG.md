@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Skill: a dashboard composition guide with the sizes each widget reads well at. New dashboards open at full width and compact, with smaller widgets, and an edit returns warnings that name the fix.
 - Public share links: `get_dashboard_view_share` and `share_dashboard_view` (28 tools), for connections where the user ticked the public share links option at sign-in.
 
 ## 1.0.0 (2026-11-29)
