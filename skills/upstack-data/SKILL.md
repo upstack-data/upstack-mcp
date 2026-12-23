@@ -73,7 +73,7 @@ Columns x rows, the default first. Leave the size out of an edit to get the defa
 | attributionTable | Sources, campaigns, ad sets and ads with spend and attributed results. One per board: readers switch level on the table. | 24x8, 24x10 | Products, and anything narrower than 24 columns. | The level it opens on. |
 | table | Several metrics for each product, country, customer type or period. | 24x7, 12x7 | More than 4 metrics at half width. | One row per value. Unset: one row per period. |
 | dailyTable | Two metrics day by day. | 12x6, 12x9 | 5 rows: only two days fit. |  |
-| funnel | How many people reach each step. | 8x6, 12x7 | 5 rows: the last step is cut. More than 4 steps need 7 rows. |  |
+| funnel | How many people reach each step. | 8x6, 12x7 | Under 6 rows: no headline. More than 5 steps under 12 columns: no headline, one line per step. `chart.showDetails` under 24x10: the table scrolls. |  |
 | funnelTable | Step counts and rates, split by a field such as device. | 24x6 |  |  |
 | timeToConvert | How long people take between two steps. | 12x8 | Leaving `funnel.time` out: the widget stays empty without the two steps. |  |
 | sessionList | The sessions behind a funnel. | 24x10 | Adding it to a board: boards don't draw it yet. Clicking a step of a funnel opens its sessions. |  |
